@@ -1,0 +1,22 @@
+﻿Değişken;Açıklama;Mevcut Veri Türü;Değişken Rolü;Örnek Değer
+customerID;Müşterinin benzersiz kimlik numarası;str;Kimlik değişkeni;7590-VHVEG
+gender;Müşterinin cinsiyeti;str;Girdi değişkeni;Female
+SeniorCitizen;Müşterinin yaşlı müşteri grubunda olup olmadığı;int64;Girdi değişkeni;0
+Partner;Müşterinin partnerinin bulunma durumu;str;Girdi değişkeni;Yes
+Dependents;Müşterinin bakmakla yükümlü olduğu kişi bulunma durumu;str;Girdi değişkeni;No
+tenure;Müşterinin şirkette kaldığı süre (ay);int64;Girdi değişkeni;1
+PhoneService;Telefon hizmeti kullanma durumu;str;Girdi değişkeni;No
+MultipleLines;Birden fazla telefon hattı kullanma durumu;str;Girdi değişkeni;No phone service
+InternetService;İnternet hizmetinin türü;str;Girdi değişkeni;DSL
+OnlineSecurity;Çevrimiçi güvenlik hizmeti kullanma durumu;str;Girdi değişkeni;No
+OnlineBackup;Çevrimiçi yedekleme hizmeti kullanma durumu;str;Girdi değişkeni;Yes
+DeviceProtection;Cihaz koruma hizmeti kullanma durumu;str;Girdi değişkeni;No
+TechSupport;Teknik destek hizmeti kullanma durumu;str;Girdi değişkeni;No
+StreamingTV;Televizyon yayın hizmeti kullanma durumu;str;Girdi değişkeni;No
+StreamingMovies;Film yayın hizmeti kullanma durumu;str;Girdi değişkeni;No
+Contract;Müşterinin sözleşme türü;str;Girdi değişkeni;Month-to-month
+PaperlessBilling;Elektronik fatura kullanma durumu;str;Girdi değişkeni;Yes
+PaymentMethod;Müşterinin ödeme yöntemi;str;Girdi değişkeni;Electronic check
+MonthlyCharges;Müşterinin aylık ücret tutarı;float64;Girdi değişkeni;29.85
+TotalCharges;Müşterinin toplam ücret tutarı;str;Girdi değişkeni;29.85
+Churn;Müşterinin hizmeti bırakma durumu;str;Hedef değişken;No

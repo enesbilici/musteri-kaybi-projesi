@@ -1,0 +1,19 @@
+# Python sanal ortamı
+.venv/
+venv/
+env/
+
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+
+# Jupyter geçici dosyaları
+.ipynb_checkpoints/
+
+# macOS dosyaları
+.DS_Store
+
+# Gizli ve yerel ayar dosyaları
+.env
+.env.*
+!.env.example
